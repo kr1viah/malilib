@@ -27,3 +27,9 @@ links
 ### misc
 * [malilib modrinth](https://modrinth.com/mod/malilib)
 * [malilib api modrinth](https://modrinth.com/mod/malilib-api)
+
+### other masa mod repos
+* [litematica](https://github.com/maruohon/litematica)     ([sakura](https://github.com/sakura-ryoko/litematica))
+* [itemscroller](https://github.com/maruohon/itemscroller) ([sakura](https://github.com/sakura-ryoko/itemscroller))
+* [tweakeroo](https://github.com/maruohon/tweakeroo)       ([sakura](https://github.com/sakura-ryoko/tweakeroo))
+* [minihud](https://github.com/maruohon/minihud)           ([sakura](https://github.com/sakura-ryoko/minihud))
