@@ -32,4 +32,4 @@ links
 * [litematica](https://github.com/maruohon/litematica)     ([sakura](https://github.com/sakura-ryoko/litematica)) ([my fork](https://github.com/kr1viah/litematica))
 * [itemscroller](https://github.com/maruohon/itemscroller) ([sakura](https://github.com/sakura-ryoko/itemscroller))
 * [tweakeroo](https://github.com/maruohon/tweakeroo)       ([sakura](https://github.com/sakura-ryoko/tweakeroo))
-* [minihud](https://github.com/maruohon/minihud)           ([sakura](https://github.com/sakura-ryoko/minihud))
+* [minihud](https://github.com/maruohon/minihud)           ([sakura](https://github.com/sakura-ryoko/minihud)) ([my fork](https://github.com/kr1viah/minihud))
